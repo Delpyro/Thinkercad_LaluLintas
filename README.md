@@ -1,9 +1,7 @@
 # Thinkercad - Simulasi Lampu Lalu Lintas
 
-Proyek ini adalah simulasi sistem lampu lalu lintas menggunakan Arduino Uno yang dibuat melalui Tinkercad.
 
 ## Rangkaian Sirkuit
-Berikut adalah visualisasi rangkaian yang digunakan dalam proyek ini:
 
 ![Rangkaian Lalu Lintas](./Screenshot%202026-04-05%20204301.png)
 
